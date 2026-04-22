@@ -1,0 +1,5 @@
+1.Download the models from the website: GCN Preg.ipynb is the GCN regression model, and GCN Pcla.ipynb is the GCN classification model.
+2. Download the data from the website: the adjacency matrix (required) and training data (optional).
+3. Before using the GCN model to predict promoter transcriptional efficiency, the target promoter must be sequentially divided into seven regions: the UP region, -35 region, spacer region, -10ext region, -10 region, Disc region, and ITR region. The features required for each region include: the interaction Gibbs free energy when the motif binds to RNAP, GC content, AT content, A content, T content, C content, and G content. If the Gibbs free energy value is missing, it should be replaced with the number “0.5”; the base content values must not be omitted.
+4. Load and open the model in a Python IDE such as Jupyter Notebook or Spyder.
+5. Run the model; note that the format of the adjacency matrix specified in the code must match the adjacency matrix you have selected.
